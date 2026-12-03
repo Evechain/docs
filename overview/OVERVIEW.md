@@ -137,7 +137,7 @@ This language is not the source of truth. It is a way to describe instructions t
 
 SDKs are the developer bridge between applications and the network.
 
-They are meant to provide safe, convenient access from common programming environments such as Python, TypeScript, Rust, Java, Go, Swift, and Kotlin.
+They are meant to provide safe, convenient access from common programming environments such as Rust, JavaScript, TypeScript, Python, and Go.
 
 An SDK should help developers:
 
