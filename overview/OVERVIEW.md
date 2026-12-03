@@ -1,6 +1,6 @@
-# Vector Network Overview
+# Evechain Network Overview
 
-Vector Network is best understood as a layered ecosystem.
+Evechain Network is best understood as a layered ecosystem.
 
 At the center is a deterministic kernel. Around that kernel are the network, the language tools, the SDKs, the wallet layer, the contract layer, and the visualization layer. Each piece has a role, but none of them replace the kernel as the source of truth.
 
@@ -32,7 +32,7 @@ The structure matters because it keeps the system clean. The core rules stay in 
 
 ## What the network is trying to do
 
-Vector Network is designed to support a broad set of decentralized actions:
+Evechain Network is designed to support a broad set of decentralized actions:
 
 - create vector state
 - certify vector validity
@@ -84,7 +84,7 @@ In a healthy network, nodes should be able to independently replay the same reco
 
 ## How wallets fit in
 
-A wallet in Vector Network is not just a signing tool. It is a user-facing way to manage a vector state.
+A wallet in Evechain Network is not just a signing tool. It is a user-facing way to manage a vector state.
 
 Wallet responsibilities can include:
 
@@ -171,11 +171,11 @@ A good visualization layer helps people see the system instead of just reading i
 
 ## Why this is not “just a blockchain”
 
-Vector Network is not framed as a standard blockchain because the emphasis is different.
+Evechain Network is not framed as a standard blockchain because the emphasis is different.
 
 Traditional chain systems often center around blocks, simple balances, and transaction ordering.
 
-Vector Network centers around:
+Evechain Network centers around:
 
 - multidimensional state
 - deterministic kernel rules
@@ -187,20 +187,18 @@ Vector Network centers around:
 
 That does not mean the network cannot borrow ideas from blockchain design. It means the project is aiming for a broader model with its own vocabulary and architecture.
 
-## The naming style
+## The Evechain identity
 
-The naming style is part of the identity of the project.
+**Evechain** is the public identity of the full Web4 network. The core repository is the protocol implementation; the language, SDKs, security boundary, Explorer, and automation projects support the same network rather than defining separate networks.
 
-Examples:
+- **Evechain** — the complete Web4 network and public-facing brand.
+- **core** — authoritative protocol state machine, consensus, storage, node, API, SDKs, CLI and Explorer.
+- **Vector Language** — the `.vx` / `.vdx` language and tooling.
+- **docs** — canonical specifications and developer guidance.
+- **Security** — supplemental request-validation components.
+- **bots** — entity automation and creator tooling.
 
-- **vNetworkx** — the broader vector network space
-- **v-kernelx** — the kernel execution environment
-- **v-authx** — certification and authorization logic
-- **v-walletx** — wallet and signing environment
-- **v-nodex** — node and sync environment
-- **v-contractx** — contract runtime space
-
-The pattern makes the ecosystem easier to organize and understand. It also reinforces the idea that each module lives inside a space, not just a codebase.
+Legacy source identifiers remain where changing them would break crate imports, binary interfaces, or historical commitments. Use Evechain in new public-facing names and documentation.
 
 ## A practical way to understand the architecture
 
@@ -222,7 +220,7 @@ This overview is not the final technical specification. It is the bridge between
 
 It should help readers understand:
 
-- what Vector Network is
+- what Evechain Network is
 - what parts it contains
 - how those parts depend on each other
 - why deterministic design matters
@@ -231,4 +229,4 @@ It should help readers understand:
 
 ## In short
 
-Vector Network is a layered decentralized ecosystem where vector state is created, validated, transformed, recorded, and synchronized through a deterministic kernel and a network of spaces around it.
+Evechain Network is a layered decentralized ecosystem where vector state is created, validated, transformed, recorded, and synchronized through a deterministic kernel and a network of spaces around it.
