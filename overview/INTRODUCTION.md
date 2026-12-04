@@ -1,10 +1,10 @@
-# Vector Network Introduction
+# Evechain Network Introduction
 
-Vector Network is a decentralized ecosystem built around the idea of **value as a vector** rather than value as a single balance.
+Evechain Network is a decentralized ecosystem built around the idea of **value as a vector** rather than value as a single balance.
 
 That sounds technical at first, but the idea is simple to describe:
 
-Instead of treating a wallet as a single number, Vector Network treats a wallet as a structured state made up of multiple token dimensions. This allows the system to represent richer forms of ownership, movement, settlement, and protocol logic while still keeping everything deterministic and auditable.
+Instead of treating a wallet as a single number, Evechain Network treats a wallet as a structured state made up of multiple token dimensions. This allows the system to represent richer forms of ownership, movement, settlement, and protocol logic while still keeping everything deterministic and auditable.
 
 The project is not trying to be a small variation of an existing blockchain. It is meant to be a **different kind of decentralized system**: one where the core unit of state is a vector, the core engine is deterministic, and every meaningful state change leaves behind an immutable record.
 
@@ -12,7 +12,7 @@ The project is not trying to be a small variation of an existing blockchain. It 
 
 Most decentralized systems were designed around one major idea: a ledger of single-token balances. That model is powerful, but it is also narrow.
 
-Vector Network exists to explore a wider model where state can be:
+Evechain Network exists to explore a wider model where state can be:
 
 - multidimensional
 - type-aware
@@ -42,7 +42,7 @@ The system is designed to feel like a connected network of spaces rather than a 
 
 ## What makes it different
 
-Vector Network emphasizes a few principles that make it distinct:
+Evechain Network emphasizes a few principles that make it distinct:
 
 ### 1. The kernel is the source of truth
 The kernel decides whether a state transition is valid. SDKs, user interfaces, and applications are only access layers.
@@ -59,20 +59,23 @@ The system recognizes that an empty vector is a real state and must be treated c
 ### 5. Operations are deterministic
 The same inputs and the same rules must always lead to the same result.
 
-## What the names mean
+## Evechain project structure
 
-The ecosystem uses a naming style that is meant to be easy to recognize:
+Evechain is the complete Web4 network, not a brand placed over a separate network product. The public identity is **Evechain**; Vector Language and the vector-state model describe parts of its protocol and developer experience.
 
-- **v** stands for **vector**
-- **x** stands for **space**
+The current repositories have distinct responsibilities:
 
-So names like **vNetworkx**, **v-kernelx**, **v-walletx**, or **v-docsx** are not random. They are intended to show that each part belongs to the vector-space ecosystem.
+- **[Evechain/core](https://github.com/Evechain/core)** — authoritative Rust protocol implementation, node runtime, consensus, storage, API, SDKs, CLI and Explorer.
+- **[Evechain/evebook](https://github.com/Evechain/evebook)** — Vector Language implementation and language tooling.
+- **[Evechain/docs](https://github.com/Evechain/docs)** — specifications, guides and reference documentation.
+- **[Evechain/Security](https://github.com/Evechain/Security)** — a supplemental request-validation and security-boundary crate.
+- **[Evechain/bots](https://github.com/Evechain/bots)** — entity-creation automation project.
 
-That naming system is useful because it makes the project feel connected. It also signals that each module is a space or environment inside the broader network.
+Older identifiers such as `vnetwork-*`, `v-kernelx`, and `vnetworkx` may remain in source packages, ABI compatibility layers, or historical records. They are implementation names, not the public Evechain brand.
 
 ## Who this is for
 
-Vector Network is meant for several kinds of people:
+Evechain Network is meant for several kinds of people:
 
 - readers who want to understand the project at a high level
 - developers who want to build tools on top of it
@@ -84,7 +87,7 @@ Vector Network is meant for several kinds of people:
 
 ## How to think about it
 
-A good way to think about Vector Network is to imagine a system where:
+A good way to think about Evechain Network is to imagine a system where:
 
 - a wallet is not just a balance sheet, but a structured vector object
 - a transfer is not just “send some coins,” but a deterministic state transition
@@ -96,7 +99,7 @@ That is the big idea.
 
 ## The project in one sentence
 
-Vector Network is a deterministic, decentralized, vector-based ecosystem where value is represented, validated, moved, and recorded as structured multidimensional state.
+Evechain Network is a deterministic, decentralized, vector-based ecosystem where value is represented, validated, moved, and recorded as structured multidimensional state.
 
 ## What comes next
 
